@@ -1,0 +1,9 @@
+{
+  "name": "IndexTool-7",
+  "short_name": "idx7",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4285f4",
+  "icons": []
+}

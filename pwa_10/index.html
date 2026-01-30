@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Index Tool 10</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4285f4">
+</head>
+<body style="padding:40px;font-family:Arial;">
+    <h1>PWA Indexer Active</h1>
+
+    <div style="background:#f0f8ff;padding:20px;border-radius:10px;">
+        <h2>
+            Target:
+            <a href="https://ecdc.nd.edu/wp-content/uploads/event-manager-uploads/event_banner/2026/01/eknajar.pdf" target="_blank">https://ecdc.nd.edu/wp-content/uploads/event-manager-uploads/event_banner/2026/01/eknajar.pdf</a>
+        </h2>
+        <p>Crawling triggered…</p>
+    </div>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+
+        fetch("https://www.google.com/ping?sitemap=https://ecdc.nd.edu/wp-content/uploads/event-manager-uploads/event_banner/2026/01/eknajar.pdf");
+        fetch("https://www.bing.com/webmaster/ping?sitemap=https://ecdc.nd.edu/wp-content/uploads/event-manager-uploads/event_banner/2026/01/eknajar.pdf");
+        fetch("https://archive.org/save/https://ecdc.nd.edu/wp-content/uploads/event-manager-uploads/event_banner/2026/01/eknajar.pdf");
+    </script>
+</body>
+</html>

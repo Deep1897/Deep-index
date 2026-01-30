@@ -1,0 +1,9 @@
+{
+  "name": "IndexTool-6",
+  "short_name": "idx6",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4285f4",
+  "icons": []
+}

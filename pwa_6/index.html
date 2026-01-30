@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Index Tool 6</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4285f4">
+</head>
+<body style="padding:40px;font-family:Arial;">
+    <h1>PWA Indexer Active</h1>
+
+    <div style="background:#f0f8ff;padding:20px;border-radius:10px;">
+        <h2>
+            Target:
+            <a href="https://www.imipe.org.mx/sites/default/files/webform/buzonoic/deltaadoa.pdf" target="_blank">https://www.imipe.org.mx/sites/default/files/webform/buzonoic/deltaadoa.pdf</a>
+        </h2>
+        <p>Crawling triggered…</p>
+    </div>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+
+        fetch("https://www.google.com/ping?sitemap=https://www.imipe.org.mx/sites/default/files/webform/buzonoic/deltaadoa.pdf");
+        fetch("https://www.bing.com/webmaster/ping?sitemap=https://www.imipe.org.mx/sites/default/files/webform/buzonoic/deltaadoa.pdf");
+        fetch("https://archive.org/save/https://www.imipe.org.mx/sites/default/files/webform/buzonoic/deltaadoa.pdf");
+    </script>
+</body>
+</html>
